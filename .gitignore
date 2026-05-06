@@ -1,0 +1,8 @@
+.env
+venv/
+venv_wsl/
+data/
+.vscode/
+data/
+tts_outputs/
+__pycache__/
